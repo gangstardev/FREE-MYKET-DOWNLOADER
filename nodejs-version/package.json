@@ -1,0 +1,13 @@
+{
+  "name": "myket-video-downloader",
+  "version": "1.0.0",
+  "description": "Download videos from Myket.ir by converting page URL to m3u8 and using FFmpeg",
+  "main": "index.js",
+  "bin": { "myket-dl": "./index.js" },
+  "scripts": {
+    "start": "node index.js",
+    "download": "node index.js"
+  },
+  "keywords": ["myket", "download", "video", "m3u8", "ffmpeg"],
+  "license": "MIT"
+}

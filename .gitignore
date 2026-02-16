@@ -1,0 +1,21 @@
+# Dependencies
+nodejs-version/node_modules/
+
+# Python
+python-version/__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+.eggs/
+
+# Output
+*.mp4
+*.m3u8
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.local

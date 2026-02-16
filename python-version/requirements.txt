@@ -1,0 +1,2 @@
+# No external dependencies — Python 3.8+ stdlib only.
+# Requires FFmpeg on your system PATH.
